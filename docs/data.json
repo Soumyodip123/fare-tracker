@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T22:15:03+00:00",
+ "generated_at": "2026-12-13T13:30:42+00:00",
  "repo": "Soumyodip123/fare-tracker",
  "route": {
   "origin": "DEL",
@@ -35,36 +35,10 @@
   "type": "live search"
  },
  "latest": {
-  "at": "2026-12-12T22:15:00+00:00",
-  "cheapest": 13172,
-  "previous": 10937,
+  "at": "2026-12-13T13:30:40+00:00",
+  "cheapest": 16828,
+  "previous": 13172,
   "flights": [
-   {
-    "airline": "IndiGo",
-    "flight_number": "6E 6076+6E 6186",
-    "dep_time": "2026-12-13 15:45",
-    "arr_time": "2026-12-13 22:40",
-    "stops": 1,
-    "duration_min": 415,
-    "baggage": "not listed",
-    "price": 13172,
-    "currency": "INR",
-    "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "6E6076+6E6186|2026-12-13 15:45"
-   },
-   {
-    "airline": "IndiGo",
-    "flight_number": "6E 5023+6E 7468",
-    "dep_time": "2026-12-13 18:10",
-    "arr_time": "2026-12-13 22:45",
-    "stops": 1,
-    "duration_min": 275,
-    "baggage": "not listed",
-    "price": 13172,
-    "currency": "INR",
-    "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "6E5023+6E7468|2026-12-13 18:10"
-   },
    {
     "airline": "IndiGo",
     "flight_number": "6E 247",
@@ -73,23 +47,10 @@
     "stops": 0,
     "duration_min": 130,
     "baggage": "not listed",
-    "price": 14203,
+    "price": 16828,
     "currency": "INR",
     "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
     "key": "6E247|2026-12-13 23:45"
-   },
-   {
-    "airline": "Akasa Air",
-    "flight_number": "QP 1260",
-    "dep_time": "2026-12-13 21:05",
-    "arr_time": "2026-12-13 23:25",
-    "stops": 0,
-    "duration_min": 140,
-    "baggage": "not listed",
-    "price": 15701,
-    "currency": "INR",
-    "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "QP1260|2026-12-13 21:05"
    },
    {
     "airline": "IndiGo",
@@ -99,49 +60,10 @@
     "stops": 0,
     "duration_min": 130,
     "baggage": "not listed",
-    "price": 15935,
+    "price": 18858,
     "currency": "INR",
     "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
     "key": "6E389|2026-12-13 22:15"
-   },
-   {
-    "airline": "IndiGo",
-    "flight_number": "6E 897",
-    "dep_time": "2026-12-13 12:20",
-    "arr_time": "2026-12-13 14:35",
-    "stops": 0,
-    "duration_min": 135,
-    "baggage": "not listed",
-    "price": 16828,
-    "currency": "INR",
-    "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "6E897|2026-12-13 12:20"
-   },
-   {
-    "airline": "Air India",
-    "flight_number": "AI 2501",
-    "dep_time": "2026-12-13 11:45",
-    "arr_time": "2026-12-13 13:55",
-    "stops": 0,
-    "duration_min": 130,
-    "baggage": "not listed",
-    "price": 17404,
-    "currency": "INR",
-    "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "AI2501|2026-12-13 11:45"
-   },
-   {
-    "airline": "Air India",
-    "flight_number": "AI 2709",
-    "dep_time": "2026-12-13 19:40",
-    "arr_time": "2026-12-13 21:45",
-    "stops": 0,
-    "duration_min": 125,
-    "baggage": "not listed",
-    "price": 17404,
-    "currency": "INR",
-    "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "AI2709|2026-12-13 19:40"
    },
    {
     "airline": "Air India",
@@ -151,186 +73,30 @@
     "stops": 0,
     "duration_min": 130,
     "baggage": "not listed",
-    "price": 17404,
+    "price": 21073,
     "currency": "INR",
     "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
     "key": "AI2727|2026-12-13 21:40"
    },
    {
-    "airline": "IndiGo",
-    "flight_number": "6E 2327",
-    "dep_time": "2026-12-13 14:00",
-    "arr_time": "2026-12-13 16:10",
-    "stops": 0,
-    "duration_min": 130,
+    "airline": "IndiGo + Qatar Airways",
+    "flight_number": "6E 1307+QR 540",
+    "dep_time": "2026-12-13 21:40",
+    "arr_time": "2026-12-15 01:55",
+    "stops": 1,
+    "duration_min": 1695,
     "baggage": "not listed",
-    "price": 17773,
+    "price": 116583,
     "currency": "INR",
     "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "6E2327|2026-12-13 14:00"
-   },
-   {
-    "airline": "IndiGo",
-    "flight_number": "6E 6517",
-    "dep_time": "2026-12-13 19:30",
-    "arr_time": "2026-12-13 21:40",
-    "stops": 0,
-    "duration_min": 130,
-    "baggage": "not listed",
-    "price": 17773,
-    "currency": "INR",
-    "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "6E6517|2026-12-13 19:30"
-   },
-   {
-    "airline": "IndiGo",
-    "flight_number": "6E 2039",
-    "dep_time": "2026-12-13 05:25",
-    "arr_time": "2026-12-13 07:30",
-    "stops": 0,
-    "duration_min": 125,
-    "baggage": "not listed",
-    "price": 18858,
-    "currency": "INR",
-    "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "6E2039|2026-12-13 05:25"
-   },
-   {
-    "airline": "IndiGo",
-    "flight_number": "6E 894",
-    "dep_time": "2026-12-13 10:30",
-    "arr_time": "2026-12-13 12:40",
-    "stops": 0,
-    "duration_min": 130,
-    "baggage": "not listed",
-    "price": 18858,
-    "currency": "INR",
-    "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "6E894|2026-12-13 10:30"
-   },
-   {
-    "airline": "IndiGo",
-    "flight_number": "6E 920",
-    "dep_time": "2026-12-13 17:15",
-    "arr_time": "2026-12-13 19:35",
-    "stops": 0,
-    "duration_min": 140,
-    "baggage": "not listed",
-    "price": 18858,
-    "currency": "INR",
-    "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "6E920|2026-12-13 17:15"
-   },
-   {
-    "airline": "IndiGo",
-    "flight_number": "6E 340",
-    "dep_time": "2026-12-13 06:15",
-    "arr_time": "2026-12-13 08:25",
-    "stops": 0,
-    "duration_min": 130,
-    "baggage": "not listed",
-    "price": 19908,
-    "currency": "INR",
-    "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "6E340|2026-12-13 06:15"
-   },
-   {
-    "airline": "IndiGo",
-    "flight_number": "6E 2192",
-    "dep_time": "2026-12-13 08:30",
-    "arr_time": "2026-12-13 10:40",
-    "stops": 0,
-    "duration_min": 130,
-    "baggage": "not listed",
-    "price": 19908,
-    "currency": "INR",
-    "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "6E2192|2026-12-13 08:30"
-   },
-   {
-    "airline": "IndiGo",
-    "flight_number": "6E 6415",
-    "dep_time": "2026-12-13 15:30",
-    "arr_time": "2026-12-13 17:40",
-    "stops": 0,
-    "duration_min": 130,
-    "baggage": "not listed",
-    "price": 19908,
-    "currency": "INR",
-    "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "6E6415|2026-12-13 15:30"
-   },
-   {
-    "airline": "Air India",
-    "flight_number": "AI 2597",
-    "dep_time": "2026-12-13 09:30",
-    "arr_time": "2026-12-13 11:45",
-    "stops": 0,
-    "duration_min": 135,
-    "baggage": "not listed",
-    "price": 21073,
-    "currency": "INR",
-    "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "AI2597|2026-12-13 09:30"
-   },
-   {
-    "airline": "Air India",
-    "flight_number": "AI 2767",
-    "dep_time": "2026-12-13 13:00",
-    "arr_time": "2026-12-13 15:10",
-    "stops": 0,
-    "duration_min": 130,
-    "baggage": "not listed",
-    "price": 21073,
-    "currency": "INR",
-    "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "AI2767|2026-12-13 13:00"
-   },
-   {
-    "airline": "Air India",
-    "flight_number": "AI 2553",
-    "dep_time": "2026-12-13 16:15",
-    "arr_time": "2026-12-13 18:25",
-    "stops": 0,
-    "duration_min": 130,
-    "baggage": "not listed",
-    "price": 21073,
-    "currency": "INR",
-    "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "AI2553|2026-12-13 16:15"
-   },
-   {
-    "airline": "Air India",
-    "flight_number": "AI 2707",
-    "dep_time": "2026-12-13 18:10",
-    "arr_time": "2026-12-13 20:15",
-    "stops": 0,
-    "duration_min": 125,
-    "baggage": "not listed",
-    "price": 21073,
-    "currency": "INR",
-    "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "AI2707|2026-12-13 18:10"
-   },
-   {
-    "airline": "Air India",
-    "flight_number": "AI 2705",
-    "dep_time": "2026-12-13 06:55",
-    "arr_time": "2026-12-13 09:05",
-    "stops": 0,
-    "duration_min": 130,
-    "baggage": "not listed",
-    "price": 25615,
-    "currency": "INR",
-    "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDREVMcgcIARIDQ0NVQAFIAXABmAEC&tfu=EgIIAg",
-    "key": "AI2705|2026-12-13 06:55"
+    "key": "6E1307+QR540|2026-12-13 21:40"
    }
   ]
  },
  "stats": {
   "lowest": 8691,
-  "highest": 13172,
-  "observations": 154
+  "highest": 16828,
+  "observations": 155
  },
  "series": [
   {
@@ -948,22 +714,33 @@
   {
    "t": "2026-12-12T22:15:00+00:00",
    "p": 13172
+  },
+  {
+   "t": "2026-12-13T13:30:40+00:00",
+   "p": 16828
   }
  ],
  "last_run": {
-  "at": "2026-12-12T22:15:00+00:00",
+  "at": "2026-12-13T13:30:40+00:00",
   "status": "ok",
   "message": "",
-  "n_flights": 22,
-  "cheapest": 13172
+  "n_flights": 4,
+  "cheapest": 16828
  },
- "last_success": "2026-12-12T22:15:00+00:00",
- "next_check_approx": "2026-12-13T01:15:00+00:00",
+ "last_success": "2026-12-13T13:30:40+00:00",
+ "next_check_approx": "2026-12-13T16:30:40+00:00",
  "quota": {
-  "used": 22,
+  "used": 23,
   "cap": 240
  },
  "runs": [
+  {
+   "at": "2026-12-13T13:30:40+00:00",
+   "status": "ok",
+   "message": "",
+   "n_flights": 4,
+   "cheapest": 16828
+  },
   {
    "at": "2026-12-12T22:15:00+00:00",
    "status": "ok",
@@ -1376,16 +1153,16 @@
    "message": "",
    "n_flights": 24,
    "cheapest": 9688
-  },
-  {
-   "at": "2026-11-16T06:34:03+00:00",
-   "status": "ok",
-   "message": "",
-   "n_flights": 24,
-   "cheapest": 9174
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-13T13:30:40+00:00",
+   "kind": "increase",
+   "price": 16828,
+   "prev_price": 14203,
+   "delivered": "{\"email\": \"ok\"}"
+  },
   {
    "at": "2026-12-12T22:15:00+00:00",
    "kind": "increase",
